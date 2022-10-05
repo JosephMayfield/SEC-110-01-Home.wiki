@@ -1,8 +1,9 @@
  ## Week 2 
 Labs 
+* [Week 2 Nmap Scanning Lab](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-2-Running-Nmap)
 
 Week Notes 
-* Week 6 Notes
+* Week 2 Notes
 
-Tech Journal (cool commands, and tools, etc.)
+Tech Journal (cool commands, tools, etc.)
 * Notes
