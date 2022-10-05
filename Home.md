@@ -16,4 +16,6 @@ Week Notes
 * [Week 6 Notes](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/_new)
 
 Tech Journal (cool commands tools etc.)
+* [Notes, Commands, Etc (2)](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Notes,-Command,-Etc)
+
  
