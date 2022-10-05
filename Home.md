@@ -3,7 +3,7 @@ Labs
 * [Week 2 Nmap Scanning Lab](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-2-Running-Nmap)
 
 Week Notes 
- * [Week 2 Notes](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-2-Running-Nmap)
+ * 
 
 Tech Journal (cool commands, tools, etc.)
 * Notes
