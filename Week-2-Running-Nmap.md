@@ -1,4 +1,3 @@
-# Assignment: Week 2 - Running Nmap 
 
 # Introduction 
 We focused on learning how to run nmap in our Linux virtual machines for the second week. We first set up all of our virtual machines and then went onto the Linux virtual machines and our Windows 7 virtual machines. For us to start the scanning process we had to find the Windows 7 IP first. we then started scanning nmap using `sudo nmap `
