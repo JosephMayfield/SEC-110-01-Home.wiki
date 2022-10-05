@@ -10,7 +10,7 @@ Tech Journal (cool commands, tools, etc.)
 
 ## Week 6
 Labs
-[Week 6 Pop Shells](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-6-Pop-A-Shell/_edit)
+* [Week 6 Pop Shells](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-6-Pop-A-Shell/_edit)
 
 Week Notes 
 * [Week 6 Notes](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/_new)
