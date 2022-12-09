@@ -18,4 +18,7 @@ Week Notes
 Tech Journal (cool commands tools etc.)
 * [Notes, Commands, Etc (2)](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Notes,-Command,-Etc)
 
+## Week 12
+* [Video Portfolio 1 Backdoor Program Video and Week 4 Metasploit Update Pictures]
+
  
