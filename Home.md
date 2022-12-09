@@ -20,5 +20,6 @@ Tech Journal (cool commands tools etc.)
 
 ## Week 12
 * [Video Portfolio 1 Backdoor Program Video and Week 4 Metasploit Update Pictures]
+[Week 12 Video Portfolio](https://github.com/JosephMayfield/SEC-110-01-Home/wiki/Week-12-Video-Portfolio-1)
 
  
